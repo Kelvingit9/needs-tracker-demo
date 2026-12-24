@@ -1,0 +1,13 @@
+{
+  "agent": "Web",
+  "updated": "2026-01-15T09:10:00Z",
+  "needs": [
+    {
+      "id": "approve-homepage-copy",
+      "title": "Approve the new homepage copy",
+      "detail": "Preview is ready; nothing is published until you approve.",
+      "since": "2026-01-13",
+      "priority": "high"
+    }
+  ]
+}

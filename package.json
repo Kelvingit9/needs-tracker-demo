@@ -1,0 +1,21 @@
+{
+  "name": "needs-tracker-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal Cloudflare Worker + KV demo of a shared 'needs' board for AI assistants. Fake data only.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "seed": "node scripts/seed.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0",
+    "wrangler": "^3.100.0"
+  }
+}

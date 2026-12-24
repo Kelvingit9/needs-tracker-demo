@@ -1,0 +1,19 @@
+{
+  "agent": "Inbox",
+  "updated": "2026-01-15T09:05:00Z",
+  "needs": [
+    {
+      "id": "reply-vendor-question",
+      "title": "Review the draft reply to a vendor",
+      "detail": "Waiting on your OK before anything is sent.",
+      "since": "2026-01-15",
+      "priority": "normal"
+    },
+    {
+      "id": "archive-newsletters",
+      "title": "Decide which newsletters to unsubscribe from",
+      "since": "2026-01-09",
+      "priority": "low"
+    }
+  ]
+}

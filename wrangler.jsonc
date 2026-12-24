@@ -1,0 +1,14 @@
+{
+  // Demo configuration. The KV id below is a placeholder; create your own with:
+  //   npx wrangler kv namespace create NEEDS
+  // and paste the returned id here. Local dev (wrangler dev) works without it.
+  "name": "needs-tracker-demo",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-01",
+  "kv_namespaces": [
+    { "binding": "NEEDS", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }
+  ]
+  // Secret (never commit the value):
+  //   npx wrangler secret put ASSISTANT_KEY
+  // For local dev put ASSISTANT_KEY=... in .dev.vars (git-ignored).
+}
